@@ -145,7 +145,7 @@ If you write a new one, follow this shape — it is what makes a cold start poss
 | A5 | [Restore and verification](Slice-A5-Restore-and-Verify) | [entry](Journal-A5-Restore-and-Verify) | ✅ |
 | A6 | [Proving verification fails](Slice-A6-Verification-Fails-Loudly) | [entry](Journal-A6-Verification-Fails-Loudly) | ✅ |
 | B1 | [Scheduler and leases](Slice-B1-Scheduler-and-Leases) | [entry](Journal-B1-Scheduler-and-Leases) | ✅ |
-| B2 | not yet written — next | — | ⬜ |
+| B2 | [SQL Server plugin](Slice-B2-Sqlserver-Plugin) | [entry](Journal-B2-Sqlserver-Plugin) | ✅ |
 
 Phase A is complete and Phase B has started. What comes next is in
 [`../../roadmap.md`](Roadmap). A brief is written when its slice starts — writing them all
