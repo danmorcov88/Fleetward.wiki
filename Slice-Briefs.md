@@ -144,11 +144,13 @@ If you write a new one, follow this shape — it is what makes a cold start poss
 | A4 | [Backup with manifest](Slice-A4-Backup-and-Manifest) | [entry](Journal-A4-Backup-and-Manifest) | ✅ |
 | A5 | [Restore and verification](Slice-A5-Restore-and-Verify) | [entry](Journal-A5-Restore-and-Verify) | ✅ |
 | A6 | [Proving verification fails](Slice-A6-Verification-Fails-Loudly) | [entry](Journal-A6-Verification-Fails-Loudly) | ✅ |
-| B1 | not yet written — next | — | ⬜ |
+| B1 | [Scheduler and leases](Slice-B1-Scheduler-and-Leases) | [entry](Journal-B1-Scheduler-and-Leases) | ✅ |
+| B2 | not yet written — next | — | ⬜ |
 
-Phase A is complete. What comes next is in [`../../roadmap.md`](Roadmap). A brief is
-written when its slice starts — writing them all now would be inventing detail that the preceding
-slice is likely to change, and a confidently wrong brief is worse than none.
+Phase A is complete and Phase B has started. What comes next is in
+[`../../roadmap.md`](Roadmap). A brief is written when its slice starts — writing them all
+now would be inventing detail that the preceding slice is likely to change, and a confidently wrong
+brief is worse than none.
 
 The Phase A briefs above use the roadmap vocabulary of the time and defer work to "Phase C" or
 "Phase F". Those labels are retired — the plan is now a numbered slice sequence, and production

@@ -34,6 +34,7 @@ the decisions with the longest reach and links back to the entries they came fro
 | [A4](Journal-A4-Backup-and-Manifest) — backups with a source manifest | 2026-08-29 | [brief](Slice-A4-Backup-and-Manifest) |
 | [A5](Journal-A5-Restore-and-Verify) — restore into a sandbox, and prove it | 2026-08-31 | [brief](Slice-A5-Restore-and-Verify) |
 | [A6](Journal-A6-Verification-Fails-Loudly) — verification fails loudly | 2026-08-31 | [brief](Slice-A6-Verification-Fails-Loudly) |
+| [B1](Journal-B1-Scheduler-and-Leases) — the scheduler and the job lease | 2026-09-02 | [brief](Slice-B1-Scheduler-and-Leases) |
 
 ## Writing an entry
 

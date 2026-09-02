@@ -9,7 +9,7 @@ the top of the affected record ([ADR-0001](ADR-0001-Record-Architecture-Decision
 
 Each carries Context, Decision, Consequences, and the alternatives that were rejected. `make docs-check` enforces that.
 
-<!-- adr-count -->24<!-- /adr-count --> records.
+<!-- adr-count -->25<!-- /adr-count --> records.
 
 | ADR                                                                | Decision                                                                          |                    | Date |
 | ------------------------------------------------------------------ | --------------------------------------------------------------------------------- | ------------------ | --- |
@@ -25,7 +25,7 @@ Each carries Context, Decision, Consequences, and the alternatives that were rej
 | [0010](ADR-0010-React-Frontend-Stack)                               | React 19 + TypeScript + Vite + Tailwind + shadcn/ui + TanStack                    |                    | 2026-07-26 |
 | [0011](ADR-0011-Opentelemetry-and-Semconv)                          | OpenTelemetry SDK and OTel database semantic conventions                          |                    | 2026-07-26 |
 | [0012](ADR-0012-Testcontainers-and-Conformance-Suite)               | testcontainers-go integration tests and a shared plugin-conformance suite         |                    | 2026-07-26 |
-| [0013](ADR-0013-Internal-Scheduler-with-Leases)                     | Internal cron scheduler with Postgres lease locking                               |                    | 2026-07-26 |
+| [0013](ADR-0013-Internal-Scheduler-with-Leases)                     | Internal cron scheduler with Postgres lease locking                               | superseded in part | 2026-07-26 |
 | [0014](ADR-0014-Slog-Structured-Logging)                            | `log/slog` for structured logging                                                 |                    | 2026-07-26 |
 | [0015](ADR-0015-Observed-and-Managed-Backups)                       | Observed and managed backups                                                      |                    | 2026-07-27 |
 | [0016](ADR-0016-Schema-Drift-Snapshots)                             | Structural drift detection via schema snapshots                                   |                    | 2026-07-27 |
@@ -37,6 +37,7 @@ Each carries Context, Decision, Consequences, and the alternatives that were rej
 | [0022](ADR-0022-Failed-and-Inconclusive-are-Different-Answers)      | A verification distinguishes a bad backup from broken machinery                   |                    | 2026-08-31 |
 | [0023](ADR-0023-Conformance-Fixtures-Seed-what-the-Contract-cannot) | The conformance suite carries a per-engine fixture, and only a fixture            |                    | 2026-08-31 |
 | [0024](ADR-0024-Production-Readiness-is-a-Slice-Property)           | Production readiness is a property of every slice, not a phase                    |                    | 2026-09-02 |
+| [0025](ADR-0025-An-Expired-Lease-Fails-its-Job)                     | An expired lease fails its job rather than making it claimable again              |                    | 2026-09-02 |
 
 ## Reading the older records
 

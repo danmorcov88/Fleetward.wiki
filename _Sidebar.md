@@ -10,6 +10,7 @@
 **Run it**
 
 - [Configuration reference](Configuration-Reference)
+- [Scheduling](Scheduling)
 
 **Extend it**
 
