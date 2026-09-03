@@ -10,6 +10,7 @@
 **Run it**
 
 - [Configuration reference](Configuration-Reference)
+- [Retention and expiry](Retention)
 - [Scheduling](Scheduling)
 
 **Extend it**
