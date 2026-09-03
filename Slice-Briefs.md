@@ -70,7 +70,8 @@ Everything below must pass before the branch is pushed. These are the same check
 
 ```bash
 make lint            # golangci-lint + buf lint + eslint
-make test            # unit tests
+make test            # Go unit tests
+make test-web        # the web app's tests
 make test-integration  # testcontainers; needs Docker
 make conformance     # the shared plugin suite
 ```
@@ -78,9 +79,15 @@ make conformance     # the shared plugin suite
 If the slice touched `api/proto/`, also:
 
 ```bash
-make proto           # regenerate, and commit the result
+make proto           # regenerate Go, OpenAPI and the web app's types; commit the result
 buf breaking --against '.git#branch=main'
 ```
+
+On Windows, run `make proto` in a worktree created with `git -c core.autocrlf=false worktree add`.
+The OpenAPI generator embeds `.proto` comments as YAML strings, so a CRLF checkout writes literal
+`
+` escapes inside them that no line-ending normalization removes and `git diff` does not show
+([ADR-0029](ADR-0029-The-Openapi-Document-is-Generated-to-Match-the-Wire)).
 
 ### 5. Close out
 
@@ -147,6 +154,7 @@ If you write a new one, follow this shape — it is what makes a cold start poss
 | B1 | [Scheduler and leases](Slice-B1-Scheduler-and-Leases) | [entry](Journal-B1-Scheduler-and-Leases) | ✅ |
 | B2 | [SQL Server plugin](Slice-B2-Sqlserver-Plugin) | [entry](Journal-B2-Sqlserver-Plugin) | ✅ |
 | B3 | [Observed backups](Slice-B3-Observed-Backups) | [entry](Journal-B3-Observed-Backups) | ✅ |
+| B4 | [Estate Overview](Slice-B4-Estate-Overview) | [entry](Journal-B4-Estate-Overview) | ✅ |
 
 Phase A is complete and Phase B has started. What comes next is in
 [`../../roadmap.md`](Roadmap). A brief is written when its slice starts — writing them all
