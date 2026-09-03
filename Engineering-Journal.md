@@ -36,6 +36,7 @@ the decisions with the longest reach and links back to the entries they came fro
 | [A6](Journal-A6-Verification-Fails-Loudly) — verification fails loudly | 2026-08-31 | [brief](Slice-A6-Verification-Fails-Loudly) |
 | [B1](Journal-B1-Scheduler-and-Leases) — the scheduler and the job lease | 2026-09-02 | [brief](Slice-B1-Scheduler-and-Leases) |
 | [B2](Journal-B2-Sqlserver-Plugin) — SQL Server, and the claim it was written to test | 2026-09-02 | [brief](Slice-B2-Sqlserver-Plugin) |
+| [B3](Journal-B3-Observed-Backups) — reporting on backups Fleetward did not take | 2026-09-02 | [brief](Slice-B3-Observed-Backups) |
 
 ## Writing an entry
 

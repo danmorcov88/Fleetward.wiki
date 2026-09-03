@@ -166,9 +166,9 @@ erDiagram
 | `connections`   | 11      | yes           | tenants, instances |
 | `roles`         | 3       |               |  |
 | `role_grants`   | 8       | yes           | tenants, users, roles, environments, instances |
-| `schedules`     | 16      | yes           | tenants, instances |
+| `schedules`     | 18      | yes           | tenants, instances |
 | `jobs`          | 19      | yes           | tenants, schedules, instances, users |
-| `backups`       | 24      | yes           | tenants, instances, jobs, schedules, users |
+| `backups`       | 29      | yes           | tenants, instances, jobs, schedules, users |
 | `verifications` | 15      | yes           | tenants, backups, jobs, users |
 | `restores`      | 16      | yes           | tenants, backups, jobs, instances, users |
 | `alert_rules`   | 14      | yes           | tenants, environments, instances |
