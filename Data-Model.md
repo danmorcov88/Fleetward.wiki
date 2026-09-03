@@ -2,16 +2,16 @@
 
 # Data model
 
-18 tables, grouped by the question they answer. The schema is deliberately ahead of the code: the
+19 tables, grouped by the question they answer. The schema is deliberately ahead of the code: the
 scheduler, alerting, and RBAC tables are complete and unused, because a column added later costs a
 migration and an audit of every query, while a column carried unused costs nothing.
 
-Drawn in four diagrams rather than one. All 18 tables in a single entity diagram is a picture nobody
+Drawn in four diagrams rather than one. All 19 tables in a single entity diagram is a picture nobody
 reads.
 
 ## Identity and tenancy
 
-Every tenant-scoped table carries `tenant_id` from the first migration. Retrofitting tenancy would mean a full-schema migration plus an audit of every query, so the column is carried unused rather than added later ([ADR-0008](ADR-0008-Oidc-Rbac-Multitenancy)).
+Every tenant-scoped table carries `tenant_id` from the first migration. Retrofitting tenancy would mean a full-schema migration plus an audit of every query, so the column is carried unused rather than added later ([ADR-0008](ADR-0008-Oidc-Rbac-Multitenancy)). `roles` is seeded and ordered by `rank`, so "at least dba" is a comparison rather than a list maintained in Go; a grant in `role_grants` covers one instance, one environment, or the whole tenant, and never two of those. `api_tokens` holds only the SHA-256 of a credential’s secret ([ADR-0033](ADR-0033-The-Bootstrap-Credential-is-Configuration-and-Never-a-Row)).
 
 ```mermaid
 erDiagram
@@ -20,6 +20,9 @@ erDiagram
     users ||--o{ role_grants : user_id
     roles ||--o{ role_grants : role_name
     users ||--o{ role_grants : granted_by
+    tenants ||--o{ api_tokens : tenant_id
+    users ||--o{ api_tokens : user_id
+    users ||--o{ api_tokens : created_by
     tenants {
         uuid id PK
     }
@@ -38,6 +41,12 @@ erDiagram
         uuid environment_id FK
         uuid instance_id FK
         uuid granted_by FK
+    }
+    api_tokens {
+        uuid id PK
+        uuid tenant_id FK
+        uuid user_id FK
+        uuid created_by FK
     }
 ```
 
@@ -176,6 +185,7 @@ erDiagram
 | `notifiers`     | 10      | yes           | tenants |
 | `events`        | 8       | yes           | tenants, instances |
 | `audit_log`     | 13      | yes           | tenants, users |
+| `api_tokens`    | 11      | yes           | tenants, users |
 
 ---
 
