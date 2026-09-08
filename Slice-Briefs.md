@@ -157,6 +157,7 @@ If you write a new one, follow this shape — it is what makes a cold start poss
 | B4 | [Estate Overview](Slice-B4-Estate-Overview) | [entry](Journal-B4-Estate-Overview) | ✅ |
 | B5 | [Retention and expiry](Slice-B5-Retention-and-Expiry) | [entry](Journal-B5-Retention-and-Expiry) | ✅ |
 | B6 | [Authorization spine](Slice-B6-Authorization-Spine) | [entry](Journal-B6-Authorization-Spine) | ✅ |
+| D1 | [The demo](Slice-D1-the-Demo) | — | ◐ brief written, not started |
 
 Phase A is complete and Phase B has started. What comes next is in
 [`../../roadmap.md`](Roadmap). A brief is written when its slice starts — writing them all
