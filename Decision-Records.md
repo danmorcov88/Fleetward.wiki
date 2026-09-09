@@ -9,7 +9,7 @@ the top of the affected record ([ADR-0001](ADR-0001-Record-Architecture-Decision
 
 Each carries Context, Decision, Consequences, and the alternatives that were rejected. `make docs-check` enforces that.
 
-<!-- adr-count -->36<!-- /adr-count --> records.
+<!-- adr-count -->37<!-- /adr-count --> records.
 
 | ADR                                                                           | Decision                                                                                                                  |                    | Date |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------ | --- |
@@ -49,6 +49,7 @@ Each carries Context, Decision, Consequences, and the alternatives that were rej
 | [0034](ADR-0034-Grants-are-Additive-and-the-Highest-Rank-Wins)                 | Grants are additive and the highest rank wins, because the schema has no way to say "deny"                                |                    | 2026-09-03 |
 | [0035](ADR-0035-Enforcement-is-a-Policy-Table-and-a-Decorator)                 | Enforcement is a policy table and a decorator, scope comes from the request, and a refusal that names somebody is audited |                    | 2026-09-03 |
 | [0036](ADR-0036-The-Scheduler-is-an-Actor-and-not-a-User)                      | The scheduler is an actor string and not a user, and the tenant comes from the caller                                     |                    | 2026-09-03 |
+| [0037](ADR-0037-The-Demo-and-the-End-to-End-Test-are-One-Program)              | The demo and the end-to-end test are one program                                                                          |                    | 2026-09-08 |
 
 ## Reading the older records
 

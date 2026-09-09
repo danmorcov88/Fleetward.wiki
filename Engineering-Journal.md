@@ -40,6 +40,7 @@ the decisions with the longest reach and links back to the entries they came fro
 | [B4](Journal-B4-Estate-Overview) — fifty servers at a glance, and a contract the client can trust | 2026-09-03 | [brief](Slice-B4-Estate-Overview) |
 | [B5](Journal-B5-Retention-and-Expiry) — the first slice that can destroy data | 2026-09-03 | [brief](Slice-B5-Retention-and-Expiry) |
 | [B6](Journal-B6-Authorization-Spine) — the slice where a stranger could | 2026-09-03 | [brief](Slice-B6-Authorization-Spine) |
+| [D1](Journal-D1-the-Demo) — the demo, which is also the end-to-end test | 2026-09-08 | [brief](Slice-D1-the-Demo) |
 
 ## Writing an entry
 

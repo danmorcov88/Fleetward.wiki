@@ -5,6 +5,7 @@
 - [Architecture](Architecture)
 - [Roadmap](Roadmap)
 - [Supported engines](Supported-Engines)
+- [The demo](The-Demo)
 - [Why Fleetward](Why-Fleetward)
 
 **Run it**
