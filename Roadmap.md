@@ -62,13 +62,21 @@ that sentence; anything that is not has been moved behind it.
 
 **D1 is outside the B-sequence on purpose.** It ships no product capability — it ships evidence,
 and an end-to-end guard every later slice inherits. It is numbered separately so the B-numbers,
-which journals and decision records refer to, stay where they are. Its cost is that the demo cannot
-show an alert firing, which is the most dramatic beat this product will ever have; the act list
-leaves the slot for B7 to fill.
+which journals and decision records refer to, stay where they are. Its cost was that the demo could
+not show an alert firing, which is the most dramatic beat this product will ever have; the act list
+left the slot, and B7 filled it.
 
 It is done. [`docs/demo.md`](The-Demo) is the page, `make demo` is the command, and the demo and the
 end-to-end test are one program so that neither can drift from the other
 ([ADR-0037](ADR-0037-The-Demo-and-the-End-to-End-Test-are-One-Program)).
+
+**B7 is done too**, and the third component of the sentence below now exists.
+[`docs/ops/alerting.md`](Alerting) is the page. Evaluation is a pass over the estate rather
+than a job ([ADR-0038](ADR-0038-Alert-Evaluation-is-a-Pass-Over-the-Estate)), the alert row is the
+record and delivery is best-effort
+([ADR-0039](ADR-0039-The-Alert-is-the-Record-and-the-Notification-is-Best-Effort)), and an
+inconclusive verification is not an alert about the artifact
+([ADR-0040](ADR-0040-An-Inconclusive-Verification-is-not-an-Alert-About-the-Artifact)).
 
 **Exit: a pilot installation.** After B9 the remaining work is engines and the identity provider.
 

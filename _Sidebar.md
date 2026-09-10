@@ -10,6 +10,7 @@
 
 **Run it**
 
+- [Alerting](Alerting)
 - [Authentication, authorization and the audit log](Authorization)
 - [Configuration reference](Configuration-Reference)
 - [Retention and expiry](Retention)
