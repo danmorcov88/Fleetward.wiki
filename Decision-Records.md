@@ -9,7 +9,7 @@ the top of the affected record ([ADR-0001](ADR-0001-Record-Architecture-Decision
 
 Each carries Context, Decision, Consequences, and the alternatives that were rejected. `make docs-check` enforces that.
 
-<!-- adr-count -->40<!-- /adr-count --> records.
+<!-- adr-count -->42<!-- /adr-count --> records.
 
 | ADR                                                                             | Decision                                                                                                                  |                    | Date |
 | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------ | --- |
@@ -53,6 +53,8 @@ Each carries Context, Decision, Consequences, and the alternatives that were rej
 | [0038](ADR-0038-Alert-Evaluation-is-a-Pass-Over-the-Estate)                      | Alert evaluation is a pass over the estate, not a job                                                                     |                    | 2026-09-09 |
 | [0039](ADR-0039-The-Alert-is-the-Record-and-the-Notification-is-Best-Effort)     | The alert row is the record, and the notification is best-effort                                                          |                    | 2026-09-09 |
 | [0040](ADR-0040-An-Inconclusive-Verification-is-not-an-Alert-About-the-Artifact) | An inconclusive verification is not an alert about the artifact                                                           |                    | 2026-09-09 |
+| [0041](ADR-0041-What-a-Fleetward-Metric-is-Allowed-to-Carry)                     | What a Fleetward metric is allowed to carry                                                                               |                    | 2026-09-10 |
+| [0042](ADR-0042-Scraping-Metrics-is-a-Question-About-the-Whole-Estate)           | Scraping metrics is a question about the whole estate                                                                     |                    | 2026-09-10 |
 
 ## Reading the older records
 

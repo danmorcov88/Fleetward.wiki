@@ -13,6 +13,7 @@
 - [Alerting](Alerting)
 - [Authentication, authorization and the audit log](Authorization)
 - [Configuration reference](Configuration-Reference)
+- [Observing Fleetward](Observability)
 - [Retention and expiry](Retention)
 - [Scheduling](Scheduling)
 

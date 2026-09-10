@@ -42,6 +42,7 @@ the decisions with the longest reach and links back to the entries they came fro
 | [B6](Journal-B6-Authorization-Spine) — the slice where a stranger could | 2026-09-03 | [brief](Slice-B6-Authorization-Spine) |
 | [D1](Journal-D1-the-Demo) — the demo, which is also the end-to-end test | 2026-09-08 | [brief](Slice-D1-the-Demo) |
 | [B7](Journal-B7-Alerts-and-Delivery) — the slice that makes it monitoring | 2026-09-09 | [brief](Slice-B7-Alerts-and-Delivery) |
+| [B8](Journal-B8-Self-Observability) — the slice that made the wiring run | 2026-09-10 | [brief](Slice-B8-Self-Observability) |
 
 ## Writing an entry
 
